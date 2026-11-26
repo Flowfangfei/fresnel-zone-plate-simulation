@@ -1,0 +1,55 @@
+# 菲涅尔波带片多波长传播仿真 — 全局配置
+# 单位约定: 长度 mm, 波长 nm(代码内部统一换算为 mm), 强度任意单位(入射振幅=1)
+
+physics:
+  n_zones: 60               # 波带数 N
+  zone_type: amplitude      # 二值振幅型
+  first_zone: open          # 第一带透光(奇数带开、偶数带闭)
+  radius_formula: exact     # exact: r_n=sqrt(n*ld*fd+(n*ld/2)^2); paraxial: r_n=sqrt(n*ld*fd)
+  incident_amplitude: 1.0   # 均匀正入射平面波振幅
+  refractive_index: 1.0
+
+propagation:
+  z_start_mm: 5.0           # 首个传播平面(z=0 出口面单独保存)
+  dz_main_mm: 5.0           # 主 z 步长
+  dz_refine_mm: 1.0         # 焦点附近加密步长
+  refine_half_range_mm: 30.0  # 数值焦点前后加密范围
+  dz_refine_fine_mm: 0.5    # 焦深很短时自动加密的步长
+  refine_fine_dof_threshold_mm: 8.0  # 轴向 FWHM 小于该值时启用 0.5 mm
+  auto_extend_step_mm: 100.0  # 未检测到主峰时每次延长量
+  past_focus_mm: 60.0       # 主峰后至少继续传播的距离(50-100mm 区间取值)
+
+grid_l0:                    # 全局粗层: 带限角谱逐步推进
+  dx_um: 6.0
+  n: 6144                   # FOV = 36.864 mm, 覆盖全部衍射级次
+  save_crop_n: 2048         # 原始数据保存中心 2048x2048 (12.288 mm, 覆盖口径与焦区)
+grid_l2:                    # 中心细层: 缩放菲涅尔(CZT/Bluestein)自出口面直接计算
+  n_in: 2048
+  dx_in_um: 6.0             # 输入采样需 <= lambda*z/(2R), 已按最不利案例核验
+  n_out: 1024
+  pixels_per_fwhm: 10.0     # 主焦斑 FWHM 至少 8-12 像素
+  dx_out_min_um: 0.8
+  dx_out_max_um: 3.0
+  apply_range_mm: 60.0      # |z - f_pred| 小于该值时启用细层
+blend:
+  inner_frac: 0.6           # 细层有效半径内缘(完全用细层)
+  outer_frac: 0.9           # 细层有效半径外缘(余弦窗过渡到粗层)
+
+display:
+  db_floor: -40.0           # 对数色标动态范围 10log10(I/Imax)
+  frame_n: 800              # 动图帧像素
+  fps: 20
+  full_fov_factor: 2.4      # 全视场动图 FOV = factor * 波带片直径
+  zoom_fov_airy_radii: 50.0 # 局部放大动图 FOV = 该倍数 * 艾里半径(截断到合理范围)
+
+metrics:
+  airy_factor: 1.22         # 艾里半径 = airy_factor * lambda_i * f / D
+  sidelobe_search_max_r: 5  # 第一旁瓣搜索上限(艾里半径倍数)
+
+validation:
+  baseline_case: C01
+  baseline_dx_um: 4.5
+  baseline_n: 8192          # 均匀高分辨率全尺寸基准网格 (FOV 36.864 mm)
+  l2_tol_pct: 1.0           # 多分辨率 vs 基准 中心剖面相对 L2 误差阈值 %
+  focus_tol_mm: 1.0         # 焦距误差阈值
+  power_tol_pct: 0.5        # 功率守恒波动阈值 %

@@ -1,0 +1,42 @@
+{
+  "schema": "fzp-object-image-frequency-study/v1",
+  "created_at": "2026-08-17T20:24:20+08:00",
+  "study_id": "OIS01",
+  "design_wavelength_nm": 632.8,
+  "design_focus_mm": 200.0,
+  "n_zones": 60,
+  "first_zone": "open",
+  "zone_boundary_formula": "exact",
+  "illumination_model": "paraxial spherical wave from an on-axis point object",
+  "propagation_model": "axisymmetric scalar Fresnel-Hankel diffraction",
+  "object_distance_range_mm": [
+    300.0,
+    1200.0
+  ],
+  "frequency_range_thz": [
+    473.7554646017699,
+    563.5196578947368
+  ],
+  "grid_shape": [
+    48,
+    48
+  ],
+  "factorial_combinations": 2304,
+  "rz_display": {
+    "z_range_mm": [
+      180.0,
+      680.0
+    ],
+    "r_range_mm": [
+      -0.8,
+      0.8
+    ],
+    "db_range": [
+      -40.0,
+      0.0
+    ],
+    "normalization": "each object-distance frame normalized to its own maximum",
+    "max_axial_curve_relative_l2": 0.010325418322812585
+  },
+  "image_distance_definition": "parabolic refinement of the strongest on-axis intensity peak in 0.90 to 1.10 times the formula prediction"
+}

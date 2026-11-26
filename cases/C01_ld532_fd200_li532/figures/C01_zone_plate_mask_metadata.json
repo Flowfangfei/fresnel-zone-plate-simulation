@@ -1,0 +1,73 @@
+{
+  "schema": "fzp-zone-mask/v1",
+  "created_at": "2026-08-24T11:56:08+08:00",
+  "case_id": "C01",
+  "mask_type": "binary-amplitude-fresnel-zone-plate",
+  "pixel_semantics": {
+    "255": "open, transmittance 1",
+    "0": "opaque, transmittance 0"
+  },
+  "parameters": {
+    "design_wavelength_nm": 532.0,
+    "design_focus_mm": 200.0,
+    "illumination_wavelength_nm": 532.0,
+    "zone_count": 60,
+    "first_zone": "open",
+    "open_zones": "odd",
+    "closed_zones": "even",
+    "outside_aperture": "opaque",
+    "boundary_formula": "r_n = sqrt(n*lambda_d*f_d + (n*lambda_d/2)^2)",
+    "formula_length_unit": "mm"
+  },
+  "geometry": {
+    "aperture_radius_mm": 2.526708277898341,
+    "aperture_diameter_mm": 5.053416555796682,
+    "first_boundary_radius_mm": 0.3261902370642016,
+    "outermost_zone_width_um": 21.14520712243273,
+    "canvas_half_width_mm": 2.5772424434563077
+  },
+  "raster": {
+    "width_px": 4097,
+    "height_px": 4097,
+    "mode": "8-bit grayscale binary",
+    "sampling": "analytic transmission evaluated at pixel centers; no antialiasing",
+    "pixel_pitch_um": 1.2584191618438823
+  },
+  "sources": [
+    "config/cases.csv",
+    "config/global.yaml",
+    "scripts/zoneplate.py",
+    "scripts/make_zone_plate_mask.py"
+  ],
+  "artifacts": {
+    "image": "cases/C01_ld532_fd200_li532/figures/C01_zone_plate_mask.png",
+    "image_sha256": "A5EDB04E62636FC329C548C689C83BB0953858F11C29EB8D8D34EBF29262A578",
+    "boundary_table": "cases/C01_ld532_fd200_li532/figures/C01_zone_plate_mask_boundaries.csv",
+    "boundary_table_sha256": "450FD52B43E05E24E573D2CA0B6E90D0565219687AAA26ADCD833525A5BAF324"
+  },
+  "verification": {
+    "status": "passed",
+    "analytic_boundary_count": 60,
+    "open_zone_count": 30,
+    "closed_zone_count": 30,
+    "maximum_formula_error_mm": 0.0,
+    "positive_axis_internal_transition_count": 59,
+    "maximum_raster_transition_error_um": 1.2565799671824252,
+    "pixel_pitch_um": 1.2584191618438823,
+    "center_pixel": 255,
+    "corner_pixels": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "unique_pixel_values": [
+      0,
+      255
+    ],
+    "outside_aperture_transmission": [
+      0.0,
+      0.0
+    ]
+  }
+}

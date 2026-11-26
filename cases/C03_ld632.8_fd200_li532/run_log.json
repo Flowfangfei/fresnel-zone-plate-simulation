@@ -1,0 +1,75 @@
+{
+  "case_id": "C03",
+  "started": "2026-07-29 03:19:46",
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.2.6",
+    "scipy": "1.16.3",
+    "h5py": "3.15.1",
+    "matplotlib": "3.10.7",
+    "imageio": "2.37.4",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "steps": [
+    {
+      "name": "setup",
+      "elapsed_s": 6.86,
+      "R_mm": 2.7557,
+      "n0": 4608,
+      "dx0_um": 6.0,
+      "P0": 11.249,
+      "P_in": 23.857
+    },
+    {
+      "name": "prescan",
+      "elapsed_s": 6.87,
+      "z_max": 600.0,
+      "z_peak": 238.0,
+      "I_peak": 3598.3,
+      "ok_past": true,
+      "decayed": true
+    },
+    {
+      "name": "refine_plan",
+      "elapsed_s": 6.87,
+      "mode": "0.5mm+1mm",
+      "dof": 7.03
+    },
+    {
+      "name": "z_list",
+      "elapsed_s": 6.87,
+      "n_planes": 267,
+      "z_max": 600.0,
+      "z_num": 237.91,
+      "n_key": 14
+    },
+    {
+      "name": "l2_plan",
+      "elapsed_s": 6.87,
+      "dx2_um": 1.094,
+      "l2_fov_mm": 1.121,
+      "px_per_fwhm": 10.7,
+      "z_range": [
+        177.9,
+        297.9
+      ]
+    },
+    {
+      "name": "done",
+      "elapsed_s": 1179.63,
+      "minutes": 19.7
+    }
+  ],
+  "checks": {
+    "power_fluctuation_pct": {
+      "value": 0.0021872222423553467,
+      "threshold_pct": 0.5
+    },
+    "l2_dual_res_rel_l2": {
+      "max": 0.27789267897605896,
+      "median": 0.0019055146258324385
+    }
+  },
+  "finished": "2026-07-29 03:39:26",
+  "total_s": 1179.63
+}

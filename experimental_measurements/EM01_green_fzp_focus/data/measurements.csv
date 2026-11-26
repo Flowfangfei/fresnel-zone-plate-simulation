@@ -1,0 +1,13 @@
+configuration,trial,measured_focus_cm,design_wavelength_nm,illumination_wavelength_nm,nominal_first_order_focus_mm,diffraction_order,note,data_origin
+F200_m1,1,19.3,532.0,532.0,200,1,主焦点,user_reported_individual_values
+F200_m1,2,19.2,532.0,532.0,200,1,主焦点,user_reported_individual_values
+F200_m1,3,19.5,532.0,532.0,200,1,主焦点,user_reported_individual_values
+F200_m1,1,23.7,632.8,532.0,200,1,主焦点,reconstructed_from_user_corrected_mean_sd
+F200_m1,2,23.4,632.8,532.0,200,1,主焦点,reconstructed_from_user_corrected_mean_sd
+F200_m1,3,23.4,632.8,532.0,200,1,主焦点,reconstructed_from_user_corrected_mean_sd
+F600_m3,1,23.5,632.8,532.0,600,3,1/3f 次焦点,user_reported_individual_values
+F600_m3,2,23.4,632.8,532.0,600,3,1/3f 次焦点,user_reported_individual_values
+F600_m3,3,23.6,632.8,532.0,600,3,1/3f 次焦点,user_reported_individual_values
+F600_m3,1,19.5,532.0,532.0,600,3,1/3f 次焦点,user_reported_individual_values
+F600_m3,2,19.5,532.0,532.0,600,3,1/3f 次焦点,user_reported_individual_values
+F600_m3,3,19.6,532.0,532.0,600,3,1/3f 次焦点,user_reported_individual_values

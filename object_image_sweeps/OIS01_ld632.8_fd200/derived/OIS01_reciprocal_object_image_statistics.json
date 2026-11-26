@@ -1,0 +1,46 @@
+{
+  "schema": "fzp-reciprocal-object-image-fit/v1",
+  "created_at": "2026-08-18T19:37:28+08:00",
+  "source": "object_image_sweeps/OIS01_ld632.8_fd200/derived/OIS01_object_distance_image_metrics.csv",
+  "illumination_wavelength_nm": 632.8,
+  "design_wavelength_nm": 632.8,
+  "design_focal_length_mm": 200.0,
+  "sample_count": 48,
+  "object_distance_range_mm": [
+    300.0,
+    1200.0
+  ],
+  "simulated_image_distance_range_mm": [
+    239.99398739971778,
+    598.8734220342739
+  ],
+  "axis_units": "m^-1",
+  "theory": {
+    "intercept_m_inverse": 5.0,
+    "slope": -1.0
+  },
+  "fit": {
+    "intercept": 4.999113223671287,
+    "slope": -0.9990085543444239,
+    "intercept_standard_error": 6.356087187863001e-05,
+    "slope_standard_error": 3.768126775710422e-05,
+    "intercept_ci95": [
+      4.998985282272019,
+      4.999241165070555
+    ],
+    "slope_ci95": [
+      -0.9990844028024539,
+      -0.9989327058863939
+    ],
+    "r_squared": 0.9999999345559148
+  },
+  "fitted_focal_length_mm": 200.0354773452425,
+  "slope_relative_difference_pct": -0.09914456555760731,
+  "intercept_relative_difference_pct": -0.017735526574256255,
+  "theory_reciprocal_residual_rmse_m_inverse": 0.0009395433298706441,
+  "theory_reciprocal_residual_max_abs_m_inverse": 0.003135270115175448,
+  "outputs": {
+    "png": "object_image_sweeps/OIS01_ld632.8_fd200/figures/OIS01_reciprocal_object_image_relation.png",
+    "svg": "object_image_sweeps/OIS01_ld632.8_fd200/figures/OIS01_reciprocal_object_image_relation.svg"
+  }
+}

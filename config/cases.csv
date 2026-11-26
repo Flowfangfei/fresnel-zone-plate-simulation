@@ -1,0 +1,9 @@
+case_id,lambda_d_nm,f_d_mm,lambda_i_nm,category,f_pred_mm,z_max_init_mm
+C01,532,200,532,matched,200.0,600
+C02,532,200,632.8,crossed,168.1,600
+C03,632.8,200,532,crossed,237.9,600
+C04,632.8,200,632.8,matched,200.0,600
+C05,532,600,532,matched,600.0,700
+C06,532,600,632.8,crossed,504.6,650
+C07,632.8,600,532,crossed,713.7,800
+C08,632.8,600,632.8,matched,600.0,700

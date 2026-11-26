@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.h5
+*.hdf5
+*.zip
+.env
+docs/ai-collaboration/
+archive/

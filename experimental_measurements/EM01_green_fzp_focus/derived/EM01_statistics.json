@@ -1,0 +1,139 @@
+{
+  "schema": "fzp-experimental-focus-analysis/v2",
+  "created_at": "2026-08-18T19:06:28+08:00",
+  "design_wavelengths_nm": [
+    532.0,
+    632.8
+  ],
+  "illumination_wavelength_nm": 532.0,
+  "interpretation": "all groups use 532 nm illumination; the 632.8 nm-designed plates are cross-illuminated. Expected focus is fd*lambda_d/(order*lambda_i).",
+  "overall": {
+    "sample_count": 12,
+    "group_count": 4,
+    "illumination_wavelength_nm": 532.0,
+    "mean_bias_vs_theory_cm": -0.4280701754385972,
+    "mae_vs_theory_cm": 0.4280701754385972,
+    "rmse_vs_theory_cm": 0.4675084743530056,
+    "mape_vs_theory_pct": 2.025073746312687,
+    "pooled_within_group_sd_cm": 0.12909944487358113,
+    "repeatability_limit_95_cm": 0.36147844564602716,
+    "design_wavelength_contrasts": [
+      {
+        "configuration": "F200_m1",
+        "design_532_mean_cm": 19.333333333333332,
+        "design_632_8_mean_cm": 23.5,
+        "observed_design_focus_ratio": 1.2155172413793105,
+        "theoretical_design_focus_ratio": 1.1894736842105262,
+        "ratio_relative_difference_pct": 2.189502593835835,
+        "design_632_8_minus_532_mean_cm": 4.166666666666668
+      },
+      {
+        "configuration": "F600_m3",
+        "design_532_mean_cm": 19.533333333333335,
+        "design_632_8_mean_cm": 23.5,
+        "observed_design_focus_ratio": 1.2030716723549486,
+        "theoretical_design_focus_ratio": 1.1894736842105262,
+        "ratio_relative_difference_pct": 1.1431936935576426,
+        "design_632_8_minus_532_mean_cm": 3.966666666666665
+      }
+    ]
+  },
+  "two_factor_anova_raw_focus": {
+    "design": "balanced 2 x 2 factorial with 3 technical repeats per cell",
+    "response": "measured_focus_cm",
+    "grand_mean_cm": 21.466666666666665,
+    "configuration_means_cm": {
+      "F200_m1": 21.416666666666668,
+      "F600_m3": 21.516666666666666
+    },
+    "design_wavelength_means": {
+      "532.0": 19.433333333333334,
+      "632.8": 23.5
+    },
+    "interaction_difference_in_differences_cm": -0.20000000000000284,
+    "error": {
+      "sum_squares": 0.13333333333333452,
+      "df": 8,
+      "mean_square": 0.016666666666666816
+    },
+    "effects": [
+      {
+        "effect": "configuration",
+        "sum_squares": 0.029999999999998726,
+        "df": 1,
+        "mean_square": 0.029999999999998726,
+        "f_value": 1.7999999999999075,
+        "p_value": 0.21654728411267996,
+        "partial_eta_squared": 0.1836734693877474
+      },
+      {
+        "effect": "design_wavelength",
+        "sum_squares": 49.61333333333333,
+        "df": 1,
+        "mean_square": 49.61333333333333,
+        "f_value": 2976.7999999999734,
+        "p_value": 1.4126130572816074e-11,
+        "partial_eta_squared": 0.9973197534173144
+      },
+      {
+        "effect": "configuration_x_design_wavelength",
+        "sum_squares": 0.030000000000000852,
+        "df": 1,
+        "mean_square": 0.030000000000000852,
+        "f_value": 1.8000000000000351,
+        "p_value": 0.21654728411266533,
+        "partial_eta_squared": 0.18367346938775803
+      }
+    ],
+    "caution": "重复测量是技术重复；小样本方差分析的 p 值只描述本数据集。配置因子同时改变名义一级焦距和观察级次，设计波长因子同时改变波带片。"
+  },
+  "two_factor_anova_theory_residual": {
+    "design": "balanced 2 x 2 factorial with 3 technical repeats per cell",
+    "response": "measured_minus_theory_cm",
+    "grand_mean_cm": -0.4280701754385972,
+    "configuration_means_cm": {
+      "F200_m1": -0.47807017543859764,
+      "F600_m3": -0.37807017543859683
+    },
+    "design_wavelength_means": {
+      "532.0": -0.5666666666666664,
+      "632.8": -0.28947368421052805
+    },
+    "interaction_difference_in_differences_cm": -0.1999999999999993,
+    "error": {
+      "sum_squares": 0.13333333333333452,
+      "df": 8,
+      "mean_square": 0.016666666666666816
+    },
+    "effects": [
+      {
+        "effect": "configuration",
+        "sum_squares": 0.030000000000000485,
+        "df": 1,
+        "mean_square": 0.030000000000000485,
+        "f_value": 1.800000000000013,
+        "p_value": 0.21654728411266777,
+        "partial_eta_squared": 0.1836734693877562
+      },
+      {
+        "effect": "design_wavelength",
+        "sum_squares": 0.23050784856878714,
+        "df": 1,
+        "mean_square": 0.23050784856878714,
+        "f_value": 13.830470914127105,
+        "p_value": 0.005880392592107707,
+        "partial_eta_squared": 0.6335397421581512
+      },
+      {
+        "effect": "configuration_x_design_wavelength",
+        "sum_squares": 0.029999999999999787,
+        "df": 1,
+        "mean_square": 0.029999999999999787,
+        "f_value": 1.7999999999999712,
+        "p_value": 0.21654728411267274,
+        "partial_eta_squared": 0.1836734693877527
+      }
+    ],
+    "caution": "重复测量是技术重复；小样本方差分析的 p 值只描述本数据集。配置因子同时改变名义一级焦距和观察级次，设计波长因子同时改变波带片。"
+  }
+}

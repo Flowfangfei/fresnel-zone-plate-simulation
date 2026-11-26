@@ -1,0 +1,73 @@
+{
+  "schema": "fzp-object-frequency-bivariate-validation/v1",
+  "created_at": "2026-08-17T20:32:47+08:00",
+  "response": "1 / simulated_image_distance_mm",
+  "predictors": [
+    "1",
+    "1 / object_distance_mm",
+    "1 / frequency_thz"
+  ],
+  "fitted_equation": "1/v = beta0 + beta_u/u + beta_nu/nu",
+  "theoretical_equation": "1/v = -1/u + [c/(f_d*lambda_d)]/nu",
+  "sample_count": 2304,
+  "degrees_of_freedom": 2301,
+  "coefficients": {
+    "intercept_per_mm": {
+      "estimate": 1.5720086598205388e-07,
+      "theory": 0.0,
+      "standard_error": 1.131768516315963e-07,
+      "ci95": [
+        -6.473842985090394e-08,
+        3.791401618150117e-07
+      ]
+    },
+    "inverse_object_distance": {
+      "estimate": -0.998808769739462,
+      "theory": -1.0,
+      "relative_difference_pct": -0.11912302605380232,
+      "standard_error": 8.691138252109792e-06,
+      "ci95": [
+        -0.9988258130223935,
+        -0.9987917264565305
+      ]
+    },
+    "inverse_frequency_thz_per_mm": {
+      "estimate": 2.3681299565540765,
+      "theory": 2.3687773230088496,
+      "relative_difference_pct": -0.027329139319465234,
+      "standard_error": 5.805144562987714e-05,
+      "ci95": [
+        2.3680161179309,
+        2.368243795177253
+      ]
+    }
+  },
+  "fit_metrics_reciprocal_space": {
+    "r_squared": 0.9999998452728802,
+    "adjusted_r_squared": 0.9999998451383934,
+    "rmse_per_mm": 2.754854709276777e-07
+  },
+  "formula_error_image_space": {
+    "mean_mm": -0.21481972048822412,
+    "rmse_mm": 0.6182551148806682,
+    "median_abs_mm": 0.040499106781538785,
+    "max_abs_mm": 6.824413651273744,
+    "mean_relative_pct": -0.03732507533656819,
+    "rmse_relative_pct": 0.07622311183607579,
+    "max_abs_relative_pct": 0.5938649047568602
+  },
+  "engineering_equivalence_check": {
+    "coefficient_relative_margin_pct": 1.0,
+    "inverse_object_distance_ci95_relative_difference_pct": [
+      -0.12082735434695291,
+      -0.11741869776065172
+    ],
+    "inverse_frequency_ci95_relative_difference_pct": [
+      -0.03213493605142004,
+      -0.02252334258751043
+    ],
+    "passed": true,
+    "note": "1% 为本研究采用的工程等效带，不是随机实验显著性阈值。"
+  },
+  "interpretation_note": "样本是确定性衍射模拟网格；标准误与95%区间用于量化网格内拟合稳定性，不代表独立随机实验的不确定度。"
+}

@@ -1,0 +1,8 @@
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.9
+h5py>=3.10
+PyYAML>=6.0
+imageio>=2.34
+imageio-ffmpeg>=0.5
+python-docx>=1.1

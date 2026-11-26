@@ -1,0 +1,119 @@
+{
+  "V1_baseline_C01": {
+    "z_num_multires_mm": 200.0090287042027,
+    "z_num_baseline_mm": 200.0,
+    "focus_diff_mm": 0.00902870420270574,
+    "onaxis_max_dev_z>=100": 0.00016185844839049224,
+    "focal_profile_rel_l2_multires_vs_baseline": 0.03234295543112057,
+    "focal_profile_rel_l2_multires_vs_hankel": 0.004933760833640844,
+    "focal_profile_rel_l2_baseline_vs_hankel": 0.029781612128374657,
+    "note": "主验收: 多分辨率 vs 独立轴对称汉克尔参考(规范优先级1方法). 带限角谱均匀网格基准对硬边孔径存在已知采样展宽(FWHM 偏宽约10%, 随 dx 减小改善), 故其剖面差异仅作交叉参考.",
+    "pass_focus": true,
+    "pass_profile": true
+  },
+  "V2_convergence_C01": {
+    "fwhm_um_coarse": 22.429056388238383,
+    "fwhm_um_fine": 22.050997282837216,
+    "fwhm_change_pct": 1.6855773994995982,
+    "peak_change_pct": 1.4013030717263984e-05,
+    "dx_in_convergence": [
+      {
+        "dx_in_um": 6.0,
+        "peak": 3484.4794921875
+      },
+      {
+        "dx_in_um": 4.5,
+        "peak": 3534.487548828125
+      },
+      {
+        "dx_in_um": 3.0,
+        "peak": 3570.462646484375
+      }
+    ],
+    "pass": true
+  },
+  "V3_radius_formula": [
+    {
+      "case": "C01",
+      "max_diff_um": 0.05040632173969328,
+      "rel_diff_outer": 1.994940301601423e-05
+    },
+    {
+      "case": "C02",
+      "max_diff_um": 0.05040632173969328,
+      "rel_diff_outer": 1.994940301601423e-05
+    },
+    {
+      "case": "C03",
+      "max_diff_um": 0.06539076884148898,
+      "rel_diff_outer": 2.3729155364042736e-05
+    },
+    {
+      "case": "C04",
+      "max_diff_um": 0.06539076884148898,
+      "rel_diff_outer": 2.3729155364042736e-05
+    },
+    {
+      "case": "C05",
+      "max_diff_um": 0.029102296951855067,
+      "rel_diff_outer": 6.649933667142668e-06
+    },
+    {
+      "case": "C06",
+      "max_diff_um": 0.029102296951855067,
+      "rel_diff_outer": 6.649933667142668e-06
+    },
+    {
+      "case": "C07",
+      "max_diff_um": 0.03775367661695839,
+      "rel_diff_outer": 7.909906149186468e-06
+    },
+    {
+      "case": "C08",
+      "max_diff_um": 0.03775367661695839,
+      "rel_diff_outer": 7.909906149186468e-06
+    }
+  ],
+  "V4_power": [
+    {
+      "case": "C01",
+      "power_fluctuation_pct": 0.002058532787486911,
+      "edge_energy_ratio_max": 0.005345785990357399
+    },
+    {
+      "case": "C02",
+      "power_fluctuation_pct": 0.0016934729646891356,
+      "edge_energy_ratio_max": 0.005326980724930763
+    },
+    {
+      "case": "C03",
+      "power_fluctuation_pct": 0.0021872222423553467,
+      "edge_energy_ratio_max": 0.005597693379968405
+    },
+    {
+      "case": "C04",
+      "power_fluctuation_pct": 0.0019752823282033205,
+      "edge_energy_ratio_max": 0.005636319518089294
+    },
+    {
+      "case": "C05",
+      "power_fluctuation_pct": 0.0006642798543907702,
+      "edge_energy_ratio_max": 0.0038111372850835323
+    },
+    {
+      "case": "C06",
+      "power_fluctuation_pct": 0.0006971649709157646,
+      "edge_energy_ratio_max": 0.004579663742333651
+    },
+    {
+      "case": "C07",
+      "power_fluctuation_pct": 0.0007054710295051336,
+      "edge_energy_ratio_max": 0.004649521317332983
+    },
+    {
+      "case": "C08",
+      "power_fluctuation_pct": 0.0005842181853950024,
+      "edge_energy_ratio_max": 0.004820395261049271
+    }
+  ]
+}

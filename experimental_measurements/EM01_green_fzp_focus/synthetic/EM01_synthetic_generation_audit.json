@@ -1,0 +1,223 @@
+{
+  "schema": "fzp-synthetic-measurement-demo/v2",
+  "created_at": "2026-08-18T19:23:17+08:00",
+  "data_status": "SYNTHETIC_NOT_MEASURED",
+  "is_measured": false,
+  "allowed_use": "method development, plotting, and statistical pipeline validation",
+  "prohibited_interpretation": "must not be represented as observed experimental data",
+  "random_seed": 20260817,
+  "generation_model": "632.8-nm-designed plate under 532-nm illumination simulation multiplied by each configuration's 532-nm-designed measured/simulated calibration factor; Gaussian noise SD copied from the 532-nm-designed technical repeats; rounded to the original 0.1 cm resolution",
+  "generation_audit": [
+    {
+      "configuration": "F200_m1",
+      "design_532_calibration_factor": 0.9666287387779544,
+      "noise_sd_cm": 0.1527525231651949,
+      "synthetic_center_before_rounding_cm": 22.9966621851609,
+      "synthetic_recorded_values_cm": [
+        22.8,
+        23.2,
+        23.0
+      ],
+      "synthetic_recorded_mean_cm": 23.0,
+      "synthetic_recorded_sd_cm": 0.1999999999999993
+    },
+    {
+      "configuration": "F600_m3",
+      "design_532_calibration_factor": 0.9766538919618122,
+      "noise_sd_cm": 0.0577350269189634,
+      "synthetic_center_before_rounding_cm": 23.234443534303637,
+      "synthetic_recorded_values_cm": [
+        23.2,
+        23.3,
+        23.3
+      ],
+      "synthetic_recorded_mean_cm": 23.266666666666666,
+      "synthetic_recorded_sd_cm": 0.0577350269189634
+    }
+  ],
+  "synthetic_combined_analysis": {
+    "group_summary": [
+      {
+        "configuration": "F200_m1",
+        "design_wavelength_nm": 532.0,
+        "illumination_wavelength_nm": 532.0,
+        "nominal_first_order_focus_mm": 200.0,
+        "diffraction_order": 1,
+        "note": "主焦点",
+        "n": 3,
+        "mean_focus_cm": 19.333333333333332,
+        "standard_deviation_cm": 0.1527525231651949,
+        "sem_cm": 0.08819171036881981,
+        "ci95_low_cm": 18.95387502997836,
+        "ci95_high_cm": 19.712791636688305,
+        "range_cm": 0.3000000000000007,
+        "cv_pct": 0.7900992577510081,
+        "nominal_order_focus_cm": 20.0,
+        "bias_vs_nominal_cm": -0.6666666666666679,
+        "relative_error_vs_nominal_pct": -3.3333333333333437,
+        "theoretical_focus_cm": 20.0,
+        "bias_vs_theory_cm": -0.6666666666666679,
+        "relative_error_vs_theory_pct": -3.3333333333333437,
+        "one_sample_t_vs_theory": -7.559289460184547,
+        "one_sample_p_vs_theory": 0.017053625634019097,
+        "implied_design_wavelength_nm": 514.2666666666667
+      },
+      {
+        "configuration": "F200_m1",
+        "design_wavelength_nm": 632.8,
+        "illumination_wavelength_nm": 532.0,
+        "nominal_first_order_focus_mm": 200.0,
+        "diffraction_order": 1,
+        "note": "合成数据演示，非实测",
+        "n": 3,
+        "mean_focus_cm": 23.0,
+        "standard_deviation_cm": 0.1999999999999993,
+        "sem_cm": 0.11547005383792475,
+        "ci95_low_cm": 22.503172457656092,
+        "ci95_high_cm": 23.496827542343908,
+        "range_cm": 0.3999999999999986,
+        "cv_pct": 0.8695652173913012,
+        "nominal_order_focus_cm": 20.0,
+        "bias_vs_nominal_cm": 3.0,
+        "relative_error_vs_nominal_pct": 14.999999999999991,
+        "theoretical_focus_cm": 23.789473684210527,
+        "bias_vs_theory_cm": -0.7894736842105274,
+        "relative_error_vs_theory_pct": -3.31858407079646,
+        "one_sample_t_vs_theory": -6.837042661456128,
+        "one_sample_p_vs_theory": 0.020729721157210772,
+        "implied_design_wavelength_nm": 611.8
+      },
+      {
+        "configuration": "F600_m3",
+        "design_wavelength_nm": 532.0,
+        "illumination_wavelength_nm": 532.0,
+        "nominal_first_order_focus_mm": 600.0,
+        "diffraction_order": 3,
+        "note": "1/3f 次焦点",
+        "n": 3,
+        "mean_focus_cm": 19.533333333333335,
+        "standard_deviation_cm": 0.0577350269189634,
+        "sem_cm": 0.03333333333333381,
+        "ci95_low_cm": 19.389911575676795,
+        "ci95_high_cm": 19.676755090989875,
+        "range_cm": 0.10000000000000142,
+        "cv_pct": 0.2955718101653416,
+        "nominal_order_focus_cm": 20.0,
+        "bias_vs_nominal_cm": -0.466666666666665,
+        "relative_error_vs_nominal_pct": -2.3333333333333206,
+        "theoretical_focus_cm": 20.0,
+        "bias_vs_theory_cm": -0.466666666666665,
+        "relative_error_vs_theory_pct": -2.3333333333333206,
+        "one_sample_t_vs_theory": -13.99999999999975,
+        "one_sample_p_vs_theory": 0.005063323673818154,
+        "implied_design_wavelength_nm": 519.5866666666667
+      },
+      {
+        "configuration": "F600_m3",
+        "design_wavelength_nm": 632.8,
+        "illumination_wavelength_nm": 532.0,
+        "nominal_first_order_focus_mm": 600.0,
+        "diffraction_order": 3,
+        "note": "合成数据演示，非实测",
+        "n": 3,
+        "mean_focus_cm": 23.266666666666666,
+        "standard_deviation_cm": 0.0577350269189634,
+        "sem_cm": 0.03333333333333381,
+        "ci95_low_cm": 23.123244909010126,
+        "ci95_high_cm": 23.410088424323206,
+        "range_cm": 0.10000000000000142,
+        "cv_pct": 0.2481448148379516,
+        "nominal_order_focus_cm": 20.0,
+        "bias_vs_nominal_cm": 3.2666666666666657,
+        "relative_error_vs_nominal_pct": 16.333333333333332,
+        "theoretical_focus_cm": 23.789473684210527,
+        "bias_vs_theory_cm": -0.5228070175438617,
+        "relative_error_vs_theory_pct": -2.197640117994104,
+        "one_sample_t_vs_theory": -15.684210526315626,
+        "one_sample_p_vs_theory": 0.004040511009281201,
+        "implied_design_wavelength_nm": 618.8933333333333
+      }
+    ],
+    "two_factor_anova": {
+      "design": "balanced 2 x 2 factorial with 3 technical repeats per cell",
+      "response": "focus_cm",
+      "grand_mean_cm": 21.283333333333335,
+      "configuration_means_cm": {
+        "F200_m1": 21.166666666666668,
+        "F600_m3": 21.400000000000002
+      },
+      "design_wavelength_means": {
+        "532.0": 19.433333333333334,
+        "632.8": 23.133333333333336
+      },
+      "interaction_difference_in_differences_cm": 0.06666666666666288,
+      "error": {
+        "sum_squares": 0.13999999999999993,
+        "df": 8,
+        "mean_square": 0.01749999999999999
+      },
+      "effects": [
+        {
+          "effect": "configuration",
+          "sum_squares": 0.16333333333333466,
+          "df": 1,
+          "mean_square": 0.16333333333333466,
+          "f_value": 9.333333333333414,
+          "p_value": 0.015700141250047366,
+          "partial_eta_squared": 0.5384615384615407
+        },
+        {
+          "effect": "design_wavelength",
+          "sum_squares": 41.070000000000064,
+          "df": 1,
+          "mean_square": 41.070000000000064,
+          "f_value": 2346.8571428571477,
+          "p_value": 3.647126046821742e-11,
+          "partial_eta_squared": 0.9966027663188547
+        },
+        {
+          "effect": "configuration_x_design_wavelength",
+          "sum_squares": 0.003333333333332954,
+          "df": 1,
+          "mean_square": 0.003333333333332954,
+          "f_value": 0.1904761904761689,
+          "p_value": 0.6740596481777816,
+          "partial_eta_squared": 0.023255813953485797
+        }
+      ],
+      "caution": "重复测量是技术重复；小样本方差分析的 p 值只描述本数据集。配置因子同时改变名义一级焦距和观察级次，设计波长因子同时改变波带片。"
+    },
+    "overall": {
+      "sample_count": 12,
+      "group_count": 4,
+      "illumination_wavelength_nm": 532.0,
+      "mean_bias_vs_theory_cm": -0.6114035087719302,
+      "mae_vs_theory_cm": 0.6114035087719302,
+      "rmse_vs_theory_cm": 0.6335386263960033,
+      "mape_vs_theory_pct": 2.7957227138643086,
+      "pooled_within_group_sd_cm": 0.1322875655532295,
+      "repeatability_limit_95_cm": 0.3704051835490426,
+      "design_wavelength_contrasts": [
+        {
+          "configuration": "F200_m1",
+          "design_532_mean_cm": 19.333333333333332,
+          "design_632_8_mean_cm": 23.0,
+          "observed_design_focus_ratio": 1.1896551724137931,
+          "theoretical_design_focus_ratio": 1.1894736842105262,
+          "ratio_relative_difference_pct": 0.015257857796768803,
+          "design_632_8_minus_532_mean_cm": 3.666666666666668
+        },
+        {
+          "configuration": "F600_m3",
+          "design_532_mean_cm": 19.533333333333335,
+          "design_632_8_mean_cm": 23.266666666666666,
+          "observed_design_focus_ratio": 1.1911262798634812,
+          "theoretical_design_focus_ratio": 1.1894736842105262,
+          "ratio_relative_difference_pct": 0.13893503277055963,
+          "design_632_8_minus_532_mean_cm": 3.7333333333333307
+        }
+      ]
+    },
+    "caution": "These statistics confirm construction assumptions and are not independent experimental evidence."
+  }
+}
